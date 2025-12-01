@@ -1,0 +1,7 @@
+{
+  "servers": {
+    "scala-startup-performance-metals": {
+      "url": "http://localhost:54246/sse"
+    }
+  }
+}

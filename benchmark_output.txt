@@ -1,0 +1,75 @@
+[0;34m=== Scala HTTP Server Startup Benchmark ===[0m
+
+[0;34mStarting measurements...[0m
+
+[0;34mMeasuring: Play Framework[0m
+Runs: 10, Port: 9000
+Docker image: play-server:latest
+
+  Run 1: [0;32m6495ms[0m
+  Run 2: [0;32m6762ms[0m
+  Run 3: [0;32m6467ms[0m
+  Run 4: [0;32m5835ms[0m
+  Run 5: [0;32m5494ms[0m
+  Run 6: [0;32m4830ms[0m
+  Run 7: [0;32m4806ms[0m
+  Run 8: [0;32m4820ms[0m
+  Run 9: [0;32m5110ms[0m
+  Run 10: [0;32m4572ms[0m
+
+[0;34mResults for Play Framework:[0m
+  Min:         4572 ms
+  Max:         6762 ms
+  Avg:         5519 ms
+  Median:      5302 ms
+  StdDev:     245.6 ms
+
+---
+
+[0;34mMeasuring: Pekko HTTP (JVM)[0m
+Runs: 10, Port: 8080
+Docker image: pekko-server:latest
+
+  Run 1: [0;32m3232ms[0m
+  Run 2: [0;32m3271ms[0m
+  Run 3: [0;32m3597ms[0m
+  Run 4: [0;32m3563ms[0m
+  Run 5: [0;32m3426ms[0m
+  Run 6: [0;32m4348ms[0m
+  Run 7: [0;32m4025ms[0m
+  Run 8: [0;32m4311ms[0m
+  Run 9: [0;32m4384ms[0m
+  Run 10: [0;32m4123ms[0m
+
+[0;34mResults for Pekko HTTP (JVM):[0m
+  Min:         3232 ms
+  Max:         4384 ms
+  Avg:         3828 ms
+  Median:      3811 ms
+  StdDev:     137.4 ms
+
+---
+
+[0;34mMeasuring: Pekko HTTP (Native)[0m
+Runs: 10, Port: 8081
+Docker image: pekko-native:latest
+
+  Run 1: [0;32m595ms[0m
+  Run 2: [0;32m563ms[0m
+  Run 3: [0;32m669ms[0m
+  Run 4: [0;32m811ms[0m
+  Run 5: [0;32m718ms[0m
+  Run 6: [0;32m627ms[0m
+  Run 7: [0;32m669ms[0m
+  Run 8: [0;32m658ms[0m
+  Run 9: [0;32m679ms[0m
+  Run 10: [0;32m869ms[0m
+
+[0;34mResults for Pekko HTTP (Native):[0m
+  Min:          563 ms
+  Max:          869 ms
+  Avg:          685 ms
+  Median:       669 ms
+  StdDev:      28.0 ms
+
+[0;34m=== Benchmark Complete ===[0m

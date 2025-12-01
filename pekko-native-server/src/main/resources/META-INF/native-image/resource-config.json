@@ -1,0 +1,10 @@
+{
+  "resources": [
+    {"pattern": "reference\\.conf$"},
+    {"pattern": "application\\.conf$"},
+    {"pattern": ".*\\.conf$"},
+    {"pattern": ".*\\.properties$"},
+    {"pattern": "version\\.conf$"},
+    {"pattern": "META-INF/.*"}
+  ]
+}
